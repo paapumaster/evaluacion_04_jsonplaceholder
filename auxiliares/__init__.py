@@ -1,0 +1,1 @@
+"""Módulo auxiliar del proyecto."""

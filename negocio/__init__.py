@@ -1,0 +1,1 @@
+"""Capa de negocio encargada de las operaciones contra la API REST."""
